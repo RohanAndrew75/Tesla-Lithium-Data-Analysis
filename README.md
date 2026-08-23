@@ -108,9 +108,9 @@ The analysis highlights several relationships observed in the dataset:
 
 ## Dashboard
 
-The analysis was developed as an interactive Tableau visualization project. The dashboards use time-series charts, comparative visualizations, scatter plots, trend lines, and regression analysis to communicate relationships within the dataset.
+The analysis is provided as an interactive Tableau workbook: `Tesla-Lithium Analysis.twbx`. Open it in Tableau Desktop to explore time-series charts, comparative visualizations, scatter plots, trend lines, and regression analysis.
 
-Screenshots of the major analyses can be included in the repository to provide a quick overview without requiring Tableau to be installed.
+The source dataset (`Tesla-Lithium Dataset.xlsx`) and the presentation summarizing the analysis (`Tesla-Lithium Project Analysis.pptx`) are also included in the repository.
 
 ## Tools and Technologies
 
@@ -126,22 +126,12 @@ Screenshots of the major analyses can be included in the repository to provide a
 ## Repository Structure
 
 ```text
-Tesla-Lithium-Dataset-Analysis/
-│
+Tesla-Lithium-Data-Analysis/
+├── LICENSE
 ├── README.md
-│
-├── data/
-│   └── Tesla-Lithium Dataset.xlsx
-│
-├── dashboard/
-│   └── Tesla-Lithium-Analysis.twbx
-│
-└── screenshots/
-    ├── dashboard-overview.png
-    ├── lithium-supply-vs-price.png
-    ├── tesla-price-vs-sales.png
-    ├── share-price-a-vs-sales.png
-    └── share-price-b-vs-sales.png
+├── Tesla-Lithium Analysis.twbx
+├── Tesla-Lithium Dataset.xlsx
+└── Tesla-Lithium Project Analysis.pptx
 ```
 
 ## Key Skills Demonstrated
