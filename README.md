@@ -129,6 +129,7 @@ The source dataset (`Tesla-Lithium Dataset.xlsx`) and the presentation summarizi
 Tesla-Lithium-Data-Analysis/
 ├── LICENSE
 ├── README.md
+├── Tesla OLS_Regression.ipynb
 ├── Tesla-Lithium Analysis.twbx
 ├── Tesla-Lithium Dataset.xlsx
 └── Tesla-Lithium Project Analysis.pptx
